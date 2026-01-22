@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>História — Antiguidade</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <div class="app" id="app">
+    <!-- Top -->
+    <header class="top" role="banner">
+      <div class="brand">
+        <div class="brand__dot" aria-hidden="true"></div>
+        <div class="brand__text">
+          <div class="brand__kicker">História</div>
+          <div class="brand__title" id="areaTitle">Antiguidade</div>
+        </div>
+      </div>
+
+      <div class="hud" aria-label="Progresso">
+        <div class="hud__chip" title="Blocos concluídos (tema atual)">
+          <span class="hud__value" id="statBlocks">0/5</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="main" role="main">
+      <!-- MAP -->
+      <section class="view view--active" id="viewMap" aria-label="Trilha">
+        <div class="glassPanel glassPanel--map">
+          <div class="mapHeader">
+            <div class="mapHeader__left">
+              <div class="mapHeader__title" id="themeTitle">Mesopotâmia</div>
+              <div class="mapHeader__sub">Trilha</div>
+            </div>
+            <div class="mapHeader__right">
+              <button class="ghost" id="btnResetTheme" type="button" title="Reiniciar tema" aria-label="Reiniciar progresso do tema">
+                ↺
+              </button>
+            </div>
+          </div>
+
+          <div class="path" aria-label="Caminho de blocos">
+            <div class="path__rail" aria-hidden="true"></div>
+            <div class="path__nodes" id="pathNodes"></div>
+          </div>
+
+          <div class="mapFooter">
+            <div class="mapFooter__hint" id="mapHint">Toque no círculo iluminado.</div>
+          </div>
+
+          <!-- CONTINUAÇÃO: lista automática de temas -->
+          <div class="themes">
+            <div class="themes__header">
+              <div class="themes__title">Temas</div>
+              <div class="themes__sub">Toque para trocar</div>
+            </div>
+            <div class="themes__list" id="themeList" aria-label="Lista de temas"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUIZ -->
+      <section class="view" id="viewQuiz" aria-label="Quiz" hidden>
+        <div class="glassPanel glassPanel--quiz">
+          <div class="quizTop">
+            <button class="ghost" id="btnBack" type="button" aria-label="Voltar">←</button>
+
+            <div class="quizMeta" aria-label="Indicadores do bloco">
+              <div class="quizMeta__pill" id="quizPill">Antiguidade</div>
+              <div class="quizMeta__sub" id="quizSub">1/8</div>
+            </div>
+
+            <div class="quizCounter" id="quizBadge" aria-label="Restantes">8</div>
+          </div>
+
+          <div class="progress" aria-label="Progresso do bloco">
+            <div class="progress__track">
+              <div class="progress__fill" id="progressBar" style="width:0%"></div>
+            </div>
+          </div>
+
+          <article class="card" aria-live="polite">
+            <h2 class="card__q" id="questionText">Carregando…</h2>
+            <div class="options" id="options"></div>
+          </article>
+
+          <div class="quizBottom">
+            <div class="micro">Teclado: 1–4</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUCCESS -->
+      <section class="view" id="viewSuccess" aria-label="Sucesso" hidden>
+        <div class="glassPanel glassPanel--success">
+          <div class="success">
+            <div class="success__spark" aria-hidden="true"></div>
+            <div class="success__title">Concluído</div>
+            <div class="success__text" id="successText">Você liberou o próximo bloco.</div>
+            <button class="primary" id="btnContinue" type="button">Continuar</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="assertive" aria-atomic="true" hidden>
+      <div class="toast__inner">
+        <div class="toast__title" id="toastTitle">Você errou</div>
+        <div class="toast__text" id="toastText">Voltando…</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

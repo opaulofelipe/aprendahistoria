@@ -1,0 +1,171 @@
+{
+  "area": "Antiguidade",
+  "temas": [
+    {
+      "id": "mesopotamia",
+      "titulo": "Mesopotâmia",
+      "perguntas": [
+      
+  {
+    "id": "meso_001",
+    "pergunta": "A palavra Mesopotâmia vem do grego e significa:",
+    "opcoes": ["Terra entre rios", "Terra do Nilo", "Terra das pirâmides", "Terra das montanhas"],
+    "correta": 0
+  },
+  {
+    "id": "meso_002",
+    "pergunta": "Quais os rios da região da Mesopotâmia?",
+    "opcoes": ["Tigre e Eufrates", "Nilo e Jordão", "Ganges e Indo", "Danúbio e Reno"],
+    "correta": 0
+  },
+  {
+    "id": "meso_003",
+    "pergunta": "A Mesopotâmia fazia parte do chamado:",
+    "opcoes": ["Crescente Fértil", "Triângulo das Bermudas", "Vale do Nilo", "Península Balcânica"],
+    "correta": 0
+  },
+  {
+    "id": "meso_004",
+    "pergunta": "As civilizações da Mesopotâmia são classificadas como:",
+    "opcoes": ["Hidráulicas", "Piramidais", "Orientais", "Nômades"],
+    "correta": 0
+  },
+  {
+    "id": "meso_005",
+    "pergunta": "Foi na Mesopotâmia que surgiu a mais antiga forma de escrita conhecida. Como ela se chamava?",
+    "opcoes": ["Cuneiforme", "Hieroglífica", "Alfabeto fenício", "Linear B"],
+    "correta": 0
+  },
+  {
+    "id": "meso_006",
+    "pergunta": "Como se chamavam as grandes construções mesopotâmicas em degraus, usadas como templos?",
+    "opcoes": ["Zigurates", "Mastabas", "Pirâmides", "Obeliscos"],
+    "correta": 0
+  },
+  {
+    "id": "meso_007",
+    "pergunta": "A maioria das civilizações mesopotâmicas eram conhecidas por sua excelência em:",
+    "opcoes": ["Astronomia e matemática", "Navegação oceânica", "Escultura em mármore", "Metalurgia do ferro industrial"],
+    "correta": 0
+  },
+  {
+    "id": "meso_008",
+    "pergunta": "O mais antigo épico conhecido é da Mesopotâmia. Qual o nome dele?",
+    "opcoes": ["Epopeia de Gilgamesh", "Ilíada", "Odisseia", "Eneida"],
+    "correta": 0
+  },
+  {
+    "id": "meso_009",
+    "pergunta": "Qual é o principal tema da Epopeia de Gilgamesh?",
+    "opcoes": ["Busca pela imortalidade", "Guerra de Troia", "Fundação de Roma", "Viagens pelo Mediterrâneo"],
+    "correta": 0
+  },
+  {
+    "id": "meso_010",
+    "pergunta": "Quem foi a mais antiga escritora conhecida, famosa por assinar obras e escrever em primeira pessoa?",
+    "opcoes": ["Enheduanna", "Safo", "Hipátia", "Aspásia"],
+    "correta": 0
+  },
+
+  {
+    "id": "meso_011",
+    "pergunta": "Qual foi a primeira civilização urbana da Mesopotâmia, conhecida pelas cidades como Ur e Uruk?",
+    "opcoes": ["Sumérios", "Assírios", "Caldeus", "Persas"],
+    "correta": 0
+  },
+  {
+    "id": "meso_012",
+    "pergunta": "Na Suméria, a organização política mais comum era a de:",
+    "opcoes": ["Cidades-estado", "Império unificado", "República democrática", "Feudos rurais"],
+    "correta": 0
+  },
+  {
+    "id": "meso_013",
+    "pergunta": "Qual invenção suméria foi essencial para administrar estoques, impostos e comércio?",
+    "opcoes": ["Escrita cuneiforme", "Imprensa", "Papel-moeda", "Bússola"],
+    "correta": 0
+  },
+  {
+    "id": "meso_014",
+    "pergunta": "Qual é considerado um dos primeiros impérios da história, surgido na Mesopotâmia?",
+    "opcoes": ["Império Acádio", "Império Romano", "Império Macedônico", "Império Bizantino"],
+    "correta": 0
+  },
+  {
+    "id": "meso_015",
+    "pergunta": "Quem unificou várias cidades para formar o Império Acádio?",
+    "opcoes": ["Sargão de Acádia", "Hammurabi", "Nabucodonosor II", "Assurbanípal"],
+    "correta": 0
+  },
+  {
+    "id": "meso_016",
+    "pergunta": "Os amoritas se destacaram principalmente por governar qual cidade e reino na Mesopotâmia?",
+    "opcoes": ["Babilônia", "Nínive", "Uruk", "Lagash"],
+    "correta": 0
+  },
+  {
+    "id": "meso_017",
+    "pergunta": "Qual rei amorita da Babilônia ficou famoso por reunir leis em uma estela?",
+    "opcoes": ["Hammurabi", "Sargão", "Ciro II", "Dario I"],
+    "correta": 0
+  },
+  {
+    "id": "meso_018",
+    "pergunta": "O Código de Hammurabi é importante porque é um exemplo antigo de:",
+    "opcoes": ["Leis escritas pelo Estado", "Democracia direta", "Direitos humanos universais", "Abolição da escravidão"],
+    "correta": 0
+  },
+  {
+    "id": "meso_019",
+    "pergunta": "Qual povo construiu um império militarizado famoso por conquistas e terror de guerra?",
+    "opcoes": ["Assírios", "Sumérios", "Amoritas", "Caldeus"],
+    "correta": 0
+  },
+  {
+    "id": "meso_020",
+    "pergunta": "Qual cidade é frequentemente associada à biblioteca de Assurbanípal, reunindo milhares de tabuletas?",
+    "opcoes": ["Nínive", "Babilônia", "Ur", "Jerusalém"],
+    "correta": 0
+  },
+  {
+    "id": "meso_021",
+    "pergunta": "Os caldeus são mais associados historicamente a qual fase da Mesopotâmia?",
+    "opcoes": ["Babilônia Neobabilônica", "Suméria arcaica", "Império Acádio", "Período micênico"],
+    "correta": 0
+  },
+  {
+    "id": "meso_022",
+    "pergunta": "Qual rei é o nome mais ligado ao auge caldeu (neobabilônico) no século VI a.C.?",
+    "opcoes": ["Nabucodonosor II", "Hammurabi", "Sargão", "Assurbanípal"],
+    "correta": 0
+  },
+  {
+    "id": "meso_023",
+    "pergunta": "Qual conquista marcou o fim da Babilônia Neobabilônica em 539 a.C.?",
+    "opcoes": ["Conquista persa de Ciro II", "Conquista romana de Augusto", "Conquista grega de Péricles", "Conquista cartaginesa de Aníbal"],
+    "correta": 0
+  },
+  {
+    "id": "meso_024",
+    "pergunta": "Quais são as grandiosas construções associadas ao reinado de Nabucodonosor II?",
+    "opcoes": ["Jardins Suspensos da Babilônia e Torre de Babel", "Torre de Babel e Mesquita de Djenné", "Jardins Suspenso da Babilônia e Mesquita de Djenné", "Torre de Babel e Farol da Mesopotâmia"],
+    "correta": 0
+  }
+
+
+      ]
+    },
+    {
+      "id": "egito_antigo",
+      "titulo": "Egito Antigo",
+      "perguntas": [
+        {
+          "id": "egi_001",
+          "pergunta": "Qual rio foi central para a organização do Egito Antigo?",
+          "opcoes": ["Nilo", "Tigre", "Eufrates", "Jordão"],
+          "correta": 0
+        }
+      ]
+    }
+  ]
+}
